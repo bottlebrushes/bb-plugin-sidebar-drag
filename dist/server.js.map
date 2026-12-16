@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": ["../../server.ts"],
+  "mappings": ";;;;;;+EAGA,eAAOA,EAA8BC,EAAkB,CAAC,CAA1BC,EAAAF,EAAA",
+  "names": ["plugin", "_bb", "__name"]
+}
