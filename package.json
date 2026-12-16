@@ -3,7 +3,13 @@
   "version": "0.1.0",
   "type": "module",
   "keywords": [
-    "bb-plugin"
+    "bb-plugin",
+    "sidebar",
+    "drag",
+    "gestures",
+    "layout",
+    "navigation",
+    "toggle"
   ],
   "engines": {
     "bb": ">=0.52",
@@ -11,15 +17,24 @@
   },
   "bb": {
     "name": "Sidebar Drag",
-    "description": "Drag the sidebar edge past its minimum width to close it, and drag the window's left edge to open it again. Hides the sidebar toggle button on wide layouts; Cmd+\\ still toggles.",
+    "description": "Drag the sidebar edge to close it and drag the window edge to bring it back, with no toggle button in the way.",
     "branding": {
-      "icon": "PanelLeftClose"
+      "icon": "./assets/icon.svg"
     },
     "server": "./server.ts",
     "app": "./app.tsx",
     "skills": []
   },
-  "bbMarketplace": {},
+  "bbMarketplace": {
+    "category": "utilities",
+    "secondaryCategories": [
+      "themes-and-appearance"
+    ],
+    "screenshots": [
+      "./screenshots/closing.png",
+      "./screenshots/closed.png"
+    ]
+  },
   "dependencies": {},
   "devDependencies": {
     "@get-bb/plugin-sdk": "0.6.255",
@@ -48,9 +63,11 @@
     "tailwind-merge": "^3.7.3",
     "vaul": "^1.1.2"
   },
-  "description": "Drag bb's sidebar closed and back open instead of using the toggle button.",
+  "description": "Drag the sidebar edge to close it and drag the window edge to bring it back, with no toggle button in the way.",
   "repository": {
     "type": "git",
     "url": "https://github.com/bottlebrushes/bb-plugin-sidebar-drag.git"
-  }
+  },
+  "license": "MIT",
+  "author": "bottlebrushes"
 }
